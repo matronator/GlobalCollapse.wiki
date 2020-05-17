@@ -1,0 +1,20 @@
+<table>
+<thead>
+  <tr>
+    <th colspan="5" align="center"><a href="https://github.com/matronator/GlobalCollapse/wiki">Back to homepage</a></th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <th>Player</th>
+    <td colspan="4">Player character • Buildings</td>
+  </tr>
+  <tr>
+    <th>City</th>
+    <td colspan="4"><a href="https://github.com/matronator/GlobalCollapse/wiki/Bar">Bar</a> • Market • <a href="https://github.com/matronator/GlobalCollapse/wiki/Darknet">Darknet</a> • Wastelands</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="5"><a href="https://global-collapse.com">Website&nbsp;<img src="https://raw.githubusercontent.com/matronator/GlobalCollapse/master/.github/external.png" alt="About" width="16"></a> • <a href="mailto:info@global-collapse.com">Contact Us</a> • FAQ</td>
+  </tr>
+</tbody>
+</table>
