@@ -8,6 +8,7 @@ Welcome to the Global Collapse: Pandemic wiki! We are still working on the wiki 
         *   Energy
         *   Training
     *   Buildings
+        *   Lands
 4.  City
     *   [Bar](https://github.com/matronator/GlobalCollapse/wiki/Bar)
     *   Market
