@@ -3,7 +3,7 @@
 <table>
   <tr>
     <th>Player</th>
-    <td colspan="4">Player character • Buildings</td>
+    <td colspan="4">Player character • [Buildings](https://github.com/matronator/GlobalCollapse/wiki/Buildings)</td>
   </tr>
   <tr>
     <th>City</th>
