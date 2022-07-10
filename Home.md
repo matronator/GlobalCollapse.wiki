@@ -7,7 +7,7 @@ Welcome to the Global Collapse: Pandemic wiki! We are still working on the wiki 
         *   Stats
         *   Energy
         *   Training
-    *   Buildings
+    *   [Buildings](https://github.com/matronator/GlobalCollapse/wiki/Buildings)
         *   Lands
 4.  City
     *   [Bar](https://github.com/matronator/GlobalCollapse/wiki/Bar)
