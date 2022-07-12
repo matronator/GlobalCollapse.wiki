@@ -2,6 +2,8 @@ Buildings are your main source of income. They produce drugs which you can then 
 
 When you purchase your land, you will have two building types available to build - Weedhouse and Meth Lab - but you can unlock additional buildings by upgrading your land. You can check Unlockables to see which buildings you can unlock and at what level. As of right now, there are only drug production buildings, but in the future there will be more types other than that.
 
+After buying a building you can upgrade it for money to further increase its capacity and production yield. If you need to reclaim the land slot the building is on to buy a different one, you can demolish the building. Demolishing doesn't cost anything, but you won't get back any money you've put into the buildings' upgrades.
+
 ## Available buildings
 
 <table>
